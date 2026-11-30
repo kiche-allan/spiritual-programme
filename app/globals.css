@@ -781,3 +781,10 @@ body { background: var(--bg); color: var(--t1); font-family: var(--font-lato), s
 }
 .bible-story-icon { position: relative; overflow: hidden; }
 .bible-story-icon svg { position: relative; z-index: 1; stroke: #fff; filter: drop-shadow(0 1px 3px rgba(0,0,0,.45)); }
+
+/* Phones: the bottom tab bar already names the site, so drop the cramped
+   logo in the top bar and let the links use the full width. */
+@media (max-width: 560px) {
+  .nav-logo { display: none !important; }
+  .nav-links { margin-left: auto; gap: 18px !important; }
+}

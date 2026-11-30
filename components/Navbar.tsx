@@ -68,7 +68,7 @@ export default function Navbar() {
       }}>
 
         {/* Logo */}
-        <Link href="/" style={{ textDecoration: "none" }}>
+        <Link href="/" className="nav-logo" style={{ textDecoration: "none" }}>
           <div style={{ display: "flex", flexDirection: "column", lineHeight: 1 }}>
             <span style={{
               fontFamily: "Lato,sans-serif",
@@ -96,7 +96,7 @@ export default function Navbar() {
         </Link>
 
         {/* Nav links */}
-        <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
+        <div className="nav-links" style={{ display: "flex", alignItems: "center", gap: 24 }}>
           <Link
             href="/progress"
             style={{

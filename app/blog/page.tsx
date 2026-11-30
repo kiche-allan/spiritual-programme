@@ -1,5 +1,6 @@
 // app/blog/page.tsx
 "use client";
+import { HeroCarousel } from "@/components/blog/HeroCarousel";
 import { Suspense, useCallback, useMemo, useState, ViewTransition } from "react";
 import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import Navbar from "@/components/Navbar";
@@ -100,15 +101,16 @@ function BlogIndexContent() {
       {/* ── HERO ── */}
       <header style={{
         background: "var(--hero)", color: "var(--hero-t)",
-        padding: "72px 24px 48px", textAlign: "center",
+        padding: "72px 24px 88px", textAlign: "center",
         position: "relative", overflow: "hidden",
       }}>
+        <HeroCarousel />
         <div style={{
           position: "absolute", inset: 0, opacity: .03,
           backgroundImage: "radial-gradient(circle,#fff 1px,transparent 1px)",
           backgroundSize: "50px 50px", pointerEvents: "none",
         }} />
-        <div style={{ maxWidth: 600, margin: "0 auto", position: "relative" }}>
+        <div style={{ maxWidth: 600, margin: "0 auto", position: "relative", zIndex: 1 }}>
           <div style={{
             fontFamily: "Lato,sans-serif",
             fontSize: 10, fontWeight: 700, letterSpacing: ".22em",
