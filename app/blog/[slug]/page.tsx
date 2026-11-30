@@ -13,6 +13,8 @@ import { YouTubeEmbed } from "@/components/blog/YouTubeEmbed";
 import { MillerUreyDiagram } from "@/components/blog/MillerUreyDiagram";
 import { getBlogPost, getBlogPosts } from "@/lib/blog-content";
 import { shadeColor } from "@/lib/utils";
+import { CardPhoto } from "@/components/ui/CardPhoto";
+import { placeholderPhoto } from "@/lib/card-image";
 
 export const revalidate = 3600; // regenerate at most once an hour
 
@@ -70,6 +72,7 @@ export default async function BlogPostPage({
           padding: "96px 24px 60px",
         }}
       >
+        <CardPhoto src={post.coverImage ?? placeholderPhoto(post.slug, 1600, 800)} scrim="strong" />
         <span className="blog-cover-pattern" aria-hidden="true" style={{ zIndex: 0 }} />
         <div style={{ maxWidth: 780, margin: "0 auto", position: "relative", zIndex: 1 }}>
 
