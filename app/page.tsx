@@ -1,5 +1,8 @@
 "use client";
-import { useMemo, useState, ViewTransition } from "react";
+import { HeroCarousel } from "@/components/blog/HeroCarousel";
+import { PhotoBand } from "@/components/ui/PhotoBand";
+import { ARCHIVE_SLIDES, BAND_SLIDES } from "@/lib/hero-images";
+import { Fragment, useMemo, useState, ViewTransition } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import { WelcomeBackCard } from "@/components/save/WelcomeBackCard";
@@ -197,13 +200,26 @@ export default function HomePage() {
           <>
             <Eyebrow text="Archive" />
             <SectionTitle text="Previous Weeks" />
+            <div
+              style={{
+                position: "relative", height: 220, borderRadius: 16, overflow: "hidden",
+                marginBottom: 20, background: "#121F3D",
+              }}
+            >
+              <HeroCarousel slides={ARCHIVE_SLIDES} soft />
+            </div>
             <div style={{
               display: "grid",
               gridTemplateColumns: "repeat(auto-fill,minmax(320px,1fr))",
               gap: 20, marginBottom: 20,
             }}>
-              {pagedRest.map(w => (
-                <WeekCard key={w.id} week={w} progress={getProgress(w.id)} />
+              {pagedRest.map((w, i) => (
+                <Fragment key={w.id}>
+                  <WeekCard week={w} progress={getProgress(w.id)} />
+                  {(i + 1) % 6 === 0 && i + 1 < pagedRest.length && (
+                    <PhotoBand slide={BAND_SLIDES[Math.floor(i / 6) % BAND_SLIDES.length]} />
+                  )}
+                </Fragment>
               ))}
             </div>
             <Pagination page={page} totalPages={totalPages} onChange={goToPage} />

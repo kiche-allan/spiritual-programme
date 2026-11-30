@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { HERO_SLIDES } from "@/lib/hero-images";
+import { HERO_SLIDES, type HeroSlide } from "@/lib/hero-images";
 
 const INTERVAL_MS = 7000;
 
@@ -11,11 +11,11 @@ const INTERVAL_MS = 7000;
  * on top carries the meaning. Auto-advances, pauses while hovered, focused or
  * touched, and does not auto-advance for people who prefer reduced motion.
  */
-export function HeroCarousel() {
+export function HeroCarousel({ slides = HERO_SLIDES, soft = false }: { slides?: HeroSlide[]; soft?: boolean }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const [reduced, setReduced] = useState(false);
-  const count = HERO_SLIDES.length;
+  const count = slides.length;
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -51,7 +51,7 @@ export function HeroCarousel() {
       onTouchStart={() => setPaused(true)}
       onTouchEnd={() => setPaused(false)}
     >
-      {HERO_SLIDES.map((s, k) => (
+      {slides.map((s, k) => (
         <div
           key={k}
           aria-hidden="true"
@@ -79,7 +79,9 @@ export function HeroCarousel() {
         aria-hidden="true"
         style={{
           position: "absolute", inset: 0, pointerEvents: "none",
-          background: "linear-gradient(180deg,rgba(18,31,61,.72) 0%,rgba(18,31,61,.58) 50%,rgba(18,31,61,.85) 100%)",
+          background: soft
+            ? "linear-gradient(180deg,rgba(18,31,61,.15) 0%,rgba(18,31,61,.25) 60%,rgba(18,31,61,.65) 100%)"
+            : "linear-gradient(180deg,rgba(18,31,61,.72) 0%,rgba(18,31,61,.58) 50%,rgba(18,31,61,.85) 100%)",
         }}
       />
 
@@ -95,7 +97,7 @@ export function HeroCarousel() {
         <button type="button" aria-label="Previous photo" onClick={prev} style={btn}>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
         </button>
-        {HERO_SLIDES.map((_, k) => (
+        {slides.map((_, k) => (
           <button
             key={k}
             type="button"
