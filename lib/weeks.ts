@@ -732,6 +732,28 @@ export const WEEKS_META: WeekMeta[] = [
   description: "Seven days on being ready for the Lord's return — a clean heart, reconciling before we worship, heeding the real alarm, carrying our own oil, living as children of the day, faithful service while we wait, and praying 'Come, Lord Jesus.'",
 },
 
+{
+  id: 35,
+  slug: "god-with-us-no-room-shepherds-marys-yes-joseph-gift-with-us-still",
+  title: "God With Us",
+  subtitle: "Week Thirty-Five",
+  heroVerse: "Behold, the virgin shall conceive and bear a son, and they shall call his name Immanuel (which means, God with us).",
+  heroRef: "Matthew 1:23",
+  publishedAt: "2026-11-30",
+  totalDays: 7,
+  accentColor: "#1A3A6E",
+  themes: [
+    { label: "A Name Worth Waiting For",          days: "Mon", color: "#1A3A6E" },
+    { label: "No Room, Yet He Came",              days: "Tue", color: "#2E6B50" },
+    { label: "Shepherds on the Night Shift",      days: "Wed", color: "#BF8B3A" },
+    { label: "Mary's Yes",                        days: "Thu", color: "#5A2D82" },
+    { label: "Joseph, Who Stayed",                days: "Fri", color: "#7A1A1A" },
+    { label: "The Gift That Cost Him Everything", days: "Sat", color: "#2C3E5A" },
+    { label: "With Us Still",                     days: "Sun", color: "#8A2040" },
+  ],
+  description: "Seven days of Advent on Immanuel, God with us — the name behind Christmas, the Saviour who came when there was no room, good news for the overlooked, Mary's costly yes, Joseph's quiet obedience, the gift that cost Him everything, and the promise that He is with us still.",
+},
+
 ];
 
 // ─── PROGRESS HELPERS (localStorage — swap for Supabase later) ───────────────

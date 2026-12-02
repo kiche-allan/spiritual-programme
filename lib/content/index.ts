@@ -36,6 +36,7 @@ const WEEK_LOADERS: Record<number, () => Promise<{ default: DayContent[] }>> = {
   32: () => import("./week-32"),
   33: () => import("./week-33"),
   34: () => import("./week-34"),
+  35: () => import("./week-35"),
 
 };
 
