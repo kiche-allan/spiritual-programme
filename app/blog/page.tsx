@@ -1,7 +1,8 @@
 // app/blog/page.tsx
 "use client";
 import { HeroCarousel } from "@/components/blog/HeroCarousel";
-import { Suspense, useCallback, useMemo, useState, ViewTransition } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useState, ViewTransition } from "react";
+import Link from "next/link";
 import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -11,6 +12,8 @@ import { BlogCard } from "@/components/blog/BlogCard";
 import { TagFilterTabs } from "@/components/blog/TagFilterTabs";
 import { SeriesPanel } from "@/components/blog/SeriesPanel";
 import { getStandalonePosts, type BlogPost } from "@/lib/blog-content";
+import { communityToCard, type CardPost } from "@/lib/community-cards";
+import type { CommunityListItem } from "@/lib/community-posts";
 
 const ARTICLES_PER_PAGE = 8;
 const STORIES_PER_PAGE = 8;
@@ -42,9 +45,25 @@ export default function BlogIndexPage() {
 }
 
 function BlogIndexContent() {
-  const posts = getStandalonePosts();
+  const builtIn = useMemo(() => getStandalonePosts(), []);
+  const [community, setCommunity] = useState<CommunityListItem[]>([]);
   const [query, setQuery] = useState("");
   const [activeTag, setActiveTag] = useState<string | null>(null);
+
+  useEffect(() => {
+    let live = true;
+    fetch("/api/community-posts")
+      .then(r => (r.ok ? r.json() : { posts: [] }))
+      .then(d => { if (live) setCommunity(d.posts ?? []); })
+      .catch(() => { /* the blog still works without community posts */ });
+    return () => { live = false; };
+  }, []);
+
+  const posts: CardPost[] = useMemo(
+    () => [...builtIn, ...community.map(communityToCard)]
+      .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)),
+    [builtIn, community]
+  );
 
   const router = useRouter();
   const pathname = usePathname();
@@ -132,8 +151,16 @@ function BlogIndexContent() {
             color: "var(--hero-a)", lineHeight: 1.75,
             fontStyle: "italic", fontWeight: 300,
           }}>
-            Reflections on faith, prayer, Scripture, and what it means to walk with God.
+            Reflections on faith, prayer, Scripture, and what it means to walk with God. Written by readers like you.
           </p>
+          <Link href="/blog/write" style={{
+            display: "inline-flex", alignItems: "center", justifyContent: "center",
+            minHeight: 48, marginTop: 22, padding: "0 26px", borderRadius: 999,
+            background: "#E3C16F", color: "#121F3D", textDecoration: "none",
+            fontFamily: "Lato,sans-serif", fontSize: 14, fontWeight: 700,
+          }}>
+            Share your reflection
+          </Link>
         </div>
       </header>
 
@@ -204,7 +231,7 @@ function BlogIndexContent() {
               <>
                 <div className="blog-card-grid">
                   {pagedArticles.map(post => (
-                    <BlogCard key={post.slug} post={post} />
+                    <BlogCard key={post.slug} post={post} href={post.href} byline={post.byline} />
                   ))}
                 </div>
                 <Pagination
@@ -268,7 +295,7 @@ function BlogIndexContent() {
               <>
                 <div className="blog-card-grid">
                   {pagedStories.map(post => (
-                    <BlogCard key={post.slug} post={post} />
+                    <BlogCard key={post.slug} post={post} href={post.href} byline={post.byline} />
                   ))}
                 </div>
                 <Pagination

@@ -124,25 +124,6 @@ export default async function BlogPostPage({
 
           {/* Meta row */}
           <div style={{ display: "flex", gap: 14, alignItems: "center", flexWrap: "wrap" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: 9 }}>
-              <div style={{
-                width: 32, height: 32, borderRadius: "50%",
-                background: "rgba(255,255,255,.2)",
-                border: "1px solid rgba(255,255,255,.4)",
-                display: "flex", alignItems: "center", justifyContent: "center",
-                fontFamily: "Lato,sans-serif",
-                fontSize: 13, color: "#fff", fontWeight: 700, flexShrink: 0,
-              }}>
-                {post.author.charAt(0)}
-              </div>
-              <span style={{
-                fontFamily: "Lato,sans-serif",
-                fontSize: 13, color: "rgba(255,255,255,.9)", fontWeight: 600,
-              }}>
-                {post.author}
-              </span>
-            </div>
-            <span style={{ color: "rgba(255,255,255,.4)", fontSize: 14 }}>·</span>
             <span style={{
               fontFamily: "Lato,sans-serif",
               fontSize: 12, color: "rgba(255,255,255,.75)",

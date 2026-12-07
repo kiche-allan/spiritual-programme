@@ -1,0 +1,47 @@
+{
+  "info": {
+    "name": "Walking With God - Community posts",
+    "description": "Checks the reader-posting endpoints. Set `baseUrl` (default https://spiritual-programme.vercel.app). Optional `accessToken` (a Supabase user access token) and `adminToken` (an ADMIN_EMAILS account's token) for the authenticated checks.\n\nRun with newman:\n  npx newman run postman/community-posts.postman_collection.json --env-var baseUrl=https://spiritual-programme.vercel.app",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "https://spiritual-programme.vercel.app" },
+    { "key": "accessToken", "value": "" },
+    { "key": "adminToken", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Public list returns 200 with a posts array",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/community-posts" },
+      "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": [
+        "pm.test('200', () => pm.response.to.have.status(200));",
+        "pm.test('has posts array', () => pm.expect(pm.response.json().posts).to.be.an('array'));"
+      ] } }]
+    },
+    {
+      "name": "Submit without sign-in returns 401",
+      "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "url": "{{baseUrl}}/api/community-posts", "body": { "mode": "raw", "raw": "{\"title\":\"A title here\",\"kind\":\"reflection\",\"body\":\"x\",\"authorName\":\"Grace\"}" } },
+      "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('401', () => pm.response.to.have.status(401));"] } }]
+    },
+    {
+      "name": "Admin list without sign-in is refused",
+      "request": { "method": "GET", "url": "{{baseUrl}}/api/community-posts/admin?status=pending" },
+      "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('401 or 403', () => pm.expect([401, 403]).to.include(pm.response.code));"] } }]
+    },
+    {
+      "name": "Admin approve without sign-in is refused",
+      "request": { "method": "PATCH", "header": [{ "key": "Content-Type", "value": "application/json" }], "url": "{{baseUrl}}/api/community-posts/admin", "body": { "mode": "raw", "raw": "{\"id\":\"00000000-0000-0000-0000-000000000000\",\"action\":\"approve\"}" } },
+      "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('401 or 403', () => pm.expect([401, 403]).to.include(pm.response.code));"] } }]
+    },
+    {
+      "name": "Report without sign-in returns 401",
+      "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "url": "{{baseUrl}}/api/community-posts/report", "body": { "mode": "raw", "raw": "{\"slug\":\"anything\"}" } },
+      "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('401', () => pm.response.to.have.status(401));"] } }]
+    },
+    {
+      "name": "Submit with a link is rejected (needs accessToken)",
+      "request": { "method": "POST", "auth": { "type": "bearer", "bearer": [{ "key": "token", "value": "{{accessToken}}", "type": "string" }] }, "header": [{ "key": "Content-Type", "value": "application/json" }], "url": "{{baseUrl}}/api/community-posts", "body": { "mode": "raw", "raw": "{\"title\":\"A fine title\",\"kind\":\"reflection\",\"body\":\"visit https://example.com\",\"authorName\":\"Grace\"}" } },
+      "event": [{ "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('400', () => pm.response.to.have.status(400));"] } }]
+    }
+  ]
+}
