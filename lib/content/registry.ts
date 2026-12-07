@@ -38,6 +38,7 @@ import week32 from "./week-32";
 import week33 from "./week-33";
 import week34 from "./week-34";
 import week35 from "./week-35";
+import week36 from "./week-36";
 
 
 
@@ -76,7 +77,8 @@ const CONTENT_REGISTRY: Record<number, DayContent[]> = {
   32: week32,
   33: week33,
   34: week34,
-  35: week35
+  35: week35,
+  36: week36
 
 };
 

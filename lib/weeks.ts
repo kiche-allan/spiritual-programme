@@ -754,6 +754,28 @@ export const WEEKS_META: WeekMeta[] = [
   description: "Seven days of Advent on Immanuel, God with us — the name behind Christmas, the Saviour who came when there was no room, good news for the overlooked, Mary's costly yes, Joseph's quiet obedience, the gift that cost Him everything, and the promise that He is with us still.",
 },
 
+{
+  id: 36,
+  slug: "joy-in-a-heavy-season-empty-chair-money-short-midnight-karibu-rejoice",
+  title: "Joy in a Heavy Season",
+  subtitle: "Week Thirty-Six",
+  heroVerse: "Rejoice in the Lord always; again I will say, Rejoice.",
+  heroRef: "Philippians 4:4",
+  publishedAt: "2026-12-07",
+  totalDays: 7,
+  accentColor: "#1A3A6E",
+  themes: [
+    { label: "Joy Is Not the Same as Happiness",     days: "Mon", color: "#1A3A6E" },
+    { label: "The Empty Chair",                      days: "Tue", color: "#2E6B50" },
+    { label: "When the Money Is Short",              days: "Wed", color: "#BF8B3A" },
+    { label: "Singing at Midnight",                  days: "Thu", color: "#5A2D82" },
+    { label: "Karibu: Making Room for the Stranger", days: "Fri", color: "#7A1A1A" },
+    { label: "A Joy Worth Sharing",                  days: "Sat", color: "#2C3E5A" },
+    { label: "Rejoice, and Again I Say Rejoice",     days: "Sun", color: "#8A2040" },
+  ],
+  description: "Seven days on finding God's joy when December is heavy — joy beyond happiness, grief and the empty chair, contentment when money is short, singing in the dark, opening our homes to strangers, sharing the good news, and the God who sings over us.",
+},
+
 ];
 
 // ─── PROGRESS HELPERS (localStorage — swap for Supabase later) ───────────────
