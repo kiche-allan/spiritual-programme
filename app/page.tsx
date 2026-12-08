@@ -14,6 +14,7 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 import { ProgressBackup } from "@/components/ui/ProgressBackup";
 import { Pagination } from "@/components/ui/Pagination";
 import { BibleStories } from "@/components/home/BibleStories";
+import { FeaturedWeek } from "@/components/week/FeaturedWeek";
 import { useAllProgress } from "@/hooks/useProgress";
 import { WEEKS_META, weekProgress, nextIncompleteDay } from "@/lib/weeks";
 
@@ -174,9 +175,6 @@ export default function HomePage() {
           <div>
             <Eyebrow text="Begin here" />
             <SectionTitle text="This Week's Programme" />
-            <p className="featured-week-lede">
-              Seven days to slow down, listen closely, and make room for what God is doing in you now.
-            </p>
           </div>
           <Link className="text-link" href={`/week/${latest.id}`}>
             Open this week <span aria-hidden="true">↗</span>
@@ -184,16 +182,7 @@ export default function HomePage() {
         </div>
 
         <div className="featured-week-layout">
-          <div className="featured-week-note">
-            <span className="featured-week-kicker">{latest.subtitle}</span>
-            <h2>{latest.title}</h2>
-            <p>{latest.description}</p>
-            <div className="featured-week-statline">
-              <span><strong>{latest.totalDays}</strong> days</span>
-              <span><strong>{getProgress(latest.id).done}</strong> completed</span>
-            </div>
-          </div>
-          <WeekCard week={latest} progress={latestProgress} isLatest continueCta={continueCta} />
+          <FeaturedWeek week={latest} days={store[String(latest.id)] ?? {}} nextDay={latestNextDay} />
         </div>
 
         {rest.length > 0 && (

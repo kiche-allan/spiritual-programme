@@ -129,9 +129,7 @@ body { background: var(--bg); color: var(--t1); font-family: var(--font-lato), s
 .text-link:hover span { transform: translate(2px, -2px); }
 .featured-week-layout {
   display: grid;
-  grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr);
-  gap: 28px;
-  align-items: center;
+  display: block;
   margin-bottom: 56px;
 }
 .featured-week-note {
@@ -174,6 +172,33 @@ body { background: var(--bg); color: var(--t1); font-family: var(--font-lato), s
   .featured-week-lede { font-size: 1.1rem; }
   .featured-week-layout { grid-template-columns: 1fr; gap: 20px; }
   .featured-week-note { padding: 8px 0 8px 18px; }
+}
+
+/* ── FEATURED WEEK (home) ────────────────────────────────────────────────── */
+.fw { position: relative; overflow: hidden; border-radius: 20px; color: #FBF4E6; }
+.fw-inner { position: relative; display: grid; grid-template-columns: minmax(0,1fr) 400px; gap: 48px; align-items: center; padding: 48px 48px; }
+.fw-kicker { color: #E8C97A; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.fw-title { margin: 12px 0 20px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1; color: #FBF4E6; }
+.fw-verse { margin: 0; max-width: 500px; padding-left: 18px; border-left: 3px solid #E8C97A; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.35rem; line-height: 1.4; color: #F2E8D6; }
+.fw-verse cite { display: block; margin-top: 10px; font-family: Lato, sans-serif; font-style: normal; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #E8C97A; }
+.fw-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 30px; }
+.fw-cta { display: inline-block; padding: 15px 28px; border-radius: 10px; background: #E8C97A; color: #1A1610; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; }
+.fw-cta:hover { background: #F0D68F; }
+.fw-status { font-size: 14px; color: #D9CDBE; }
+.fw-path { background: #FBF6EA; color: #1A1610; border-radius: 16px; padding: 22px 24px 14px; }
+.fw-path-label { display: block; margin-bottom: 8px; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8A5F1F; }
+.fw-path ol { list-style: none; margin: 0; padding: 0; position: relative; }
+.fw-path ol::before { content: ''; position: absolute; left: 14px; top: 26px; bottom: 26px; width: 2px; background: #D9C9A6; }
+.fw-path li a { position: relative; display: flex; align-items: center; gap: 14px; padding: 9px 0; text-decoration: none; color: inherit; }
+.fw-dot { position: relative; z-index: 1; flex: none; width: 30px; height: 30px; border-radius: 50%; border: 2px solid #C08A3E; background: #FBF6EA; color: #1A1610; font-size: 14px; font-weight: 700; text-align: center; line-height: 26px; }
+.fw-path li.is-done .fw-dot { background: #C08A3E; color: #fff; }
+.fw-path li.is-next .fw-dot { background: #E8C97A; }
+.fw-day { display: block; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #8A5F1F; }
+.fw-day-title { display: block; margin-top: 2px; font-size: 16px; line-height: 1.3; color: #2A241C; }
+.fw-path li.is-next .fw-day-title { font-weight: 700; }
+.fw-path li a:hover .fw-day-title { text-decoration: underline; }
+@media (max-width: 900px) {
+  .fw-inner { grid-template-columns: 1fr; gap: 28px; padding: 28px 20px; }
 }
 
 /* ── WEEK GRADIENT CARDS ─────────────────────────────────────────────────── */
