@@ -27,6 +27,8 @@ import { WEEKS_META } from "@/lib/weeks";
 interface Props {
   meta: WeekMeta;
   days: DayContent[];
+  /** Day number from a /week/N/day/D link. */
+  initialDay?: number;
 }
 
 function getReadMinutes(day: DayContent): number {
@@ -41,9 +43,12 @@ function getReadMinutes(day: DayContent): number {
   return Math.max(1, Math.ceil(wordCount / 200));
 }
 
-export function DayReader({ meta, days }: Props) {
+export function DayReader({ meta, days, initialDay }: Props) {
   const weekId = meta.id;
-  const [cur, setCur] = useState(0);
+  const [cur, setCur] = useState(() => {
+    const i = days.findIndex(d => d.num === initialDay);
+    return i >= 0 ? i : 0;
+  });
   const { toggle, doneCount, pct, isDone } = useProgress(weekId, days.length);
   const { toast } = useToast();
 
@@ -58,6 +63,7 @@ export function DayReader({ meta, days }: Props) {
 
   const handleSelect = (i: number) => {
     setCur(i);
+    window.history.replaceState(null, "", `/week/${weekId}/day/${days[i].num}`);
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -69,7 +75,10 @@ export function DayReader({ meta, days }: Props) {
     if (!dayParam) return;
     const dayNum = parseInt(dayParam, 10);
     const idx = days.findIndex(d => d.num === dayNum);
-    if (idx >= 0) setCur(idx);
+    if (idx >= 0) {
+      setCur(idx);
+      window.history.replaceState(null, "", `/week/${weekId}/day/${dayNum}`);
+    }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -106,7 +115,7 @@ export function DayReader({ meta, days }: Props) {
   const readMinutes = getReadMinutes(day);
 
   const handleShareDay = async () => {
-    const shareUrl = `${window.location.origin}${window.location.pathname}?day=${day.num}`;
+    const shareUrl = `${window.location.origin}/week/${weekId}/day/${day.num}`;
     const shareText = `${day.title} — Walking With God`;
     if (typeof navigator !== "undefined" && navigator.share) {
       try {

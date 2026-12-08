@@ -18,10 +18,10 @@ export function FeaturedWeek({ week, days, nextDay }: Props) {
 
   const cta =
     done === 0
-      ? { label: "Start Day 1 →", href: `/week/${week.id}?day=1` }
+      ? { label: "Start Day 1 →", href: `/week/${week.id}/day/1` }
       : nextDay === null
       ? { label: "Review this week →", href: `/week/${week.id}` }
-      : { label: `Continue with Day ${nextDay} →`, href: `/week/${week.id}?day=${nextDay}` };
+      : { label: `Continue with Day ${nextDay} →`, href: `/week/${week.id}/day/${nextDay}` };
 
   const status =
     done === 0
@@ -59,7 +59,7 @@ export function FeaturedWeek({ week, days, nextDay }: Props) {
               const isNext = nextDay === n;
               return (
                 <li key={t.label} className={isDone ? "is-done" : isNext ? "is-next" : ""}>
-                  <Link href={`/week/${week.id}?day=${n}`}>
+                  <Link href={`/week/${week.id}/day/${n}`}>
                     <span className="fw-dot" aria-hidden="true">{isDone ? "✓" : ""}</span>
                     <span>
                       <span className="fw-day">

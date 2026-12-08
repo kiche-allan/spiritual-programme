@@ -57,10 +57,10 @@ export default function HomePage() {
   const latestNextDay = nextIncompleteDay(store, latest.id, latest.totalDays);
   const continueCta =
     latestProgress.done === 0
-      ? { label: "Begin Week →", href: `/week/${latest.id}?day=1` }
+      ? { label: "Begin Week →", href: `/week/${latest.id}/day/1` }
       : latestNextDay === null
       ? { label: "Review Week →", href: `/week/${latest.id}` }
-      : { label: `Continue from Day ${latestNextDay} →`, href: `/week/${latest.id}?day=${latestNextDay}` };
+      : { label: `Continue from Day ${latestNextDay} →`, href: `/week/${latest.id}/day/${latestNextDay}` };
 
   return (
     <ViewTransition>
