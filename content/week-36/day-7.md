@@ -2,43 +2,35 @@
 num: 7
 abbr: "Sun"
 name: "Sunday"
-title: "Rejoice, and Again I Say Rejoice"
-theme: "Philippians 4:4–7 · The God Who Sings Over You"
+title: "Fellowship: You Were Not Made to Walk Alone"
+theme: "Hebrews 10:24–25 · Knowing God Together"
 accent: "#8A2040"
-bg: "#FAF0F4"
+bg: "#F9EDF1"
 verses:
   - label: "Anchor"
-    text: "Rejoice in the Lord always; again I will say, Rejoice."
-    ref: "Philippians 4:4 — ESV"
-  - label: "The Peace of God"
-    text: "Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
-    ref: "Philippians 4:6–7 — ESV"
-  - label: "He Sings Over You"
-    text: "The Lord your God is in your midst, a mighty one who will save; he will rejoice over you with gladness; he will quiet you by his love; he will exult over you with loud singing."
-    ref: "Zephaniah 3:17 — ESV"
+    text: "And let us consider how we may spur one another on toward love and good deeds, not giving up meeting together, as some are in the habit of doing, but encouraging one another — and all the more as you see the Day approaching."
+    ref: "Hebrews 10:24–25 — NIV"
+  - label: "Devoted to One Another"
+    text: "They devoted themselves to the apostles' teaching and to fellowship, to the breaking of bread and to prayer."
+    ref: "Acts 2:42 — NIV"
+  - label: "Two Are Better"
+    text: "Two are better than one, because they have a good return for their labour: if either of them falls down, one can help the other up. But pity anyone who falls and has no one to help them up."
+    ref: "Ecclesiastes 4:9–10 — NIV"
 ---
 
 ## Revelation
 
-Did you know that God sings?
+We have spent the week on the disciplines you practise with God: surrender, Scripture, worship, prayer, silence. Today we meet the discipline you cannot practise alone. The Christian life was never designed to be lived in private. From the first days of the church, those who followed Jesus devoted themselves to one another: to teaching, to fellowship, to sharing meals, to prayer. Knowing God is deeply personal, but it is never merely individual.
 
-We spend so much of our lives wondering what God thinks of us. We assume that He is disappointed, or distant, or tired of our repeated failures. And then we read Zephaniah: "The Lord your God is in your midst, a mighty one who will save; he will rejoice over you with gladness; he will quiet you by his love; he will exult over you with loud singing."
+Hebrews 10:24–25 is written to people who were tempted to drift. It does not say, "Meet together because you must." It says, consider how you may spur one another on. Gathering is not about attendance. It is about encouragement. Someone in that room is carrying something heavy, and your presence, your word, your prayer may be what carries them through the week. And someone in that room has a word for you. You will know God more fully in the company of others who know Him than you ever will on your own.
 
-He rejoices over you. He quiets you by His love. He sings over you. Just as a mother sings softly over a restless child, our God stands over His people and sings.
+Ecclesiastes puts it plainly: if one falls, the other can lift them up. Pity the person who falls with no one beside them. Many believers have stopped growing not because they stopped believing but because they stopped belonging. They know about God, but they have no one to pray with, no one to ask the honest question, no one to say, "I noticed you were not yourself this week."
 
-Hold that thought as we look at Paul's command: "Rejoice in the Lord always; again I will say, Rejoice." Paul writes these words from prison, so this is not the cheerfulness of a man with an easy life. Notice also where he places the joy: "in the Lord." Not in the season, not in the circumstances, not in the gifts or the guests. In the Lord, who does not change.
-
-And then he tells us how to live it out. "Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God." Joy and anxiety cannot live in the same room for long. So we hand over the anxiety. We name each worry before God and thank Him in advance for how He will carry it.
-
-The promise that follows is one of the loveliest in Scripture: "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus." The word "guard" is a military word. Peace stands at the gate of your heart like a sentry, keeping out fear and worry.
-
-Look back over the week. We saw that joy is not the same as happiness. We sat with the empty chair, and learned that God is near to the brokenhearted. We learned contentment when the money is short, and the courage to sing at midnight. We opened our doors to strangers and our mouths to those who are lost. All of it flows from the same source: a God who rejoices over us.
-
-So as you gather with His people today, let the singing be real. Not performed, but received. Let yourself be loved. And then walk into the week ahead, a week closer to Christmas, with your hands open and your heart steady. The Lord is in your midst, and He is singing.
+So as this week closes, bring everything together. Know Him (Monday). Yield to Him (Tuesday). Listen to Him (Wednesday). Worship Him (Thursday). Talk with Him (Friday). Make room for Him (Saturday). And walk with His people (today). None of these earns anything. Each one is a way of staying close to the One who already holds you.
 
 ## Morning Prayer
 
-Father, thank You that You rejoice over me with singing. Quiet my heart with Your love. I hand You my worries, one by one, and I thank You for how You will carry them. Let Your peace stand guard over my heart and mind, and let Your joy be my strength this week. Amen.
+Father, thank You that You did not leave me to walk alone. Place me among Your people, and make me an encouragement to someone this week. Soften my heart where I have drifted, and bind us together in love. Keep drawing me to know You more. Amen.
 
 ## Amen
 
@@ -46,6 +38,7 @@ In Jesus' name, Amen.
 
 ## Daily Practices
 
-- Read Zephaniah 3:14–20 and Philippians 4:4–9 aloud. Let the picture of God singing over you sink in.
-- Journal: "What worry am I handing to God today?" Write it down, write "thank You" next to it, and tear off or cross out the page as a sign of release.
-- Sing or play one song of praise today, and encourage someone around you with the words of Philippians 4:4.
+- Gather with your church family today, with the aim of encouraging someone, not only receiving.
+- Contact one believer you have not spoken to in a while and ask how you can pray for them.
+- Identify one person or small group with whom you can pray or read Scripture regularly, and invite them.
+- Review the week: choose the one discipline that helped you most, and commit to it for the next seven days.

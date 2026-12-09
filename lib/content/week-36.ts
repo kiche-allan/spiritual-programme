@@ -10,45 +10,43 @@ const week_36: DayContent[] = [
     num: 1,
     abbr: "Mon",
     name: "Monday",
-    title: `Joy Is Not the Same as Happiness`,
-    theme: `Nehemiah 8:10 · The Joy of the Lord`,
+    title: `Knowing God: More Than Information, More Than Religion`,
+    theme: `Philippians 3:10 · Knowing About God and Knowing God`,
     accent: "#1A3A6E",
     bg: "#EBF1FA",
     verses: [
     {
       label: `Anchor`,
-      text: `And do not be grieved, for the joy of the Lord is your strength.`,
-      ref: `Nehemiah 8:10 — ESV`,
+      text: `I want to know Christ — yes, to know the power of his resurrection and participation in his sufferings, becoming like him in his death.`,
+      ref: `Philippians 3:10 — NIV`,
     },
     {
-      label: `Joy in the Morning`,
-      text: `Weeping may tarry for the night, but joy comes with the morning.`,
-      ref: `Psalm 30:5 — ESV`,
+      label: `Eternal Life Is Knowing`,
+      text: `Now this is eternal life: that they know you, the only true God, and Jesus Christ, whom you have sent.`,
+      ref: `John 17:3 — NIV`,
     },
     {
-      label: `Full Joy`,
-      text: `These things I have spoken to you, that my joy may be in you, and that your joy may be full.`,
-      ref: `John 15:11 — ESV`,
+      label: `Let Him Who Boasts`,
+      text: `But let the one who boasts boast about this: that they have the understanding to know me, that I am the Lord, who exercises kindness, justice and righteousness on earth, for in these I delight, declares the Lord.`,
+      ref: `Jeremiah 9:24 — NIV`,
     }
     ],
     revelation: [
-    `Why do so many of us feel less joyful in December than the songs say we should?`,
-    `The radio is playing carols. The shops are bright. Everyone is telling us it is the happiest time of the year. And yet many people are quietly carrying a heavy heart: a job that did not come through, a loan that is overdue, a relationship that is strained, a chair that will be empty at the table. When happiness is the standard, those people feel like they are failing at Christmas.`,
-    `Here is a truth that can set us free: joy and happiness are not the same thing. Happiness depends on what is happening. A good salary, a safe journey, a full table, good news from the doctor. When circumstances change, happiness goes with them. Joy is different. It is rooted in who God is, and so it does not depend on what is happening around us.`,
-    `Look at when Nehemiah spoke these words. The people of Israel had just heard the Law read aloud, and they were weeping. They had been in exile, their city had been in ruins, and now they saw how far they had drifted from God. It was a moment of sorrow. And Nehemiah told them, "Do not be grieved, for the joy of the Lord is your strength."`,
-    `Notice what he did not say. He did not tell them to pretend. He did not say, "Cheer up, it's not so bad." He pointed them to a joy that belonged to God and was offered to them as a gift: "the joy of the Lord." Not a joy we manufacture, but a joy we receive. It is a strength, something that holds us up when everything else gives way.`,
-    `That is why Jesus could say, on the night before His cross, "These things I have spoken to you, that my joy may be in you, and that your joy may be full." He was about to be betrayed, beaten and killed, and He was talking about joy. His joy was not the absence of suffering. It was the presence of the Father in the middle of it.`,
-    `So if this season feels heavy, you do not need to hide it. David wrote, "Weeping may tarry for the night, but joy comes with the morning." The night is real. The weeping is real. But the night does not get the last word. A morning is coming.`,
-    `This week, we will walk through the things that rob us of joy in December and find out what God says about each: grief, money pressure, tiredness, loneliness. For today, take one step. Ask God not for a happy mood, but for His joy, and then trust that He will give it.`
+    `There is a version of the Christian life that is entirely correct and entirely empty. It has the right theology, the right church attendance, the right vocabulary, the right moral behaviour, and yet the Person at the centre of all of it remains, in some deep and unacknowledged sense, a stranger. The doctrines are known. The story is known. The commands are known. But the Person, the living, present, speaking, pursuing Person of Jesus Christ, is known about rather than known. And the gap between these two things is the gap between religion and relationship, between information and encounter, between a faith that can be explained and a faith that has been experienced.`,
+    `John 17:3 is one of the most compressed and most important definitions in the New Testament: this is eternal life, that they know you, the only true God, and Jesus Christ, whom you have sent. Eternal life is not defined here as going to heaven when you die, though that is included. It is not defined as the forgiveness of sins, though that is foundational. It is defined as knowing God. The knowing is the life. The relationship is the inheritance. What you are being saved into is not primarily a destination but a Person, and the quality and depth of that knowing is what gives the Christian life its substance.`,
+    `The Greek word Jesus uses, ginosko, is the word for intimate, experiential, relational knowledge. Not the knowledge of a textbook but the knowledge of a friendship. Not the knowledge that describes someone accurately but the knowledge that knows them from the inside: their character, their voice, their ways, their heart. Paul uses the same word in Philippians 3:10, and he uses it with an ache: I want to know Christ. This is Paul, who had a direct encounter with the risen Christ on the Damascus road, who had been caught up to the third heaven, who had written more of the New Testament than anyone else, and he is still pressing toward more knowing. Still aching for a depth of relationship with Christ that has not yet been fully reached.`,
+    `This is the invitation at the beginning of this week. Not to know more about God, since you may already know a great deal about Him. But to know God Himself, more deeply, more honestly, more intimately than you currently do. Jeremiah 9:24 says this is the one legitimate boast available to a human being: not wisdom, not strength, not wealth, but the understanding to know God. The knowing itself is the treasure.`,
+    `Over the next six days we will look at the ways that knowing is built: surrender, Scripture, worship, prayer, silence, and the company of other believers. None of them is a way of earning God's love. Each one is a way of spending time with Someone who already loves you.`
     ],
     prayers: [
-    `Father, I come to You with my real feelings. I am not going to pretend. Thank You that You do not ask me to fake happiness. Give me Your joy, the kind that holds me up when circumstances do not. Be my strength today. Amen.`
+    `Lord Jesus, I confess that I may know a great deal about You and still know You too little. I do not want a faith that only explains. I want a faith that encounters. Teach me to know You the way Paul longed to, with an ache that will not settle for less. Draw near to me this week, and help me to draw near to You. Amen.`
     ],
     amen: `In Jesus' name, Amen.`,
     practices: [
-    `Read Nehemiah 8:1–12 and Psalm 30. Notice how the people moved from weeping to rejoicing, and what caused it.`,
-    `Journal: "What is stealing my joy this December?" Write down the honest answer, then pray over it line by line.`,
-    `Send one encouraging message today to someone who may be finding this season heavy. Tell them they don't have to pretend with you.`
+    `Read John 17:1–5 slowly, twice. Underline every time Jesus speaks of knowing.`,
+    `Journal: "Do I know about God, or do I know God? What is one honest difference I can name?"`,
+    `Spend five minutes today with no requests, simply telling Jesus what you appreciate about who He is.`,
+    `Tell one trusted friend that you want to know God more deeply this week, and ask them to pray with you.`
     ],
   },
 
@@ -56,46 +54,42 @@ const week_36: DayContent[] = [
     num: 2,
     abbr: "Tue",
     name: "Tuesday",
-    title: `The Empty Chair`,
-    theme: `Psalm 34:18 · God Near the Brokenhearted`,
+    title: `Not My Will But Yours: The Power of Submission`,
+    theme: `Luke 22:42 · The Most Powerful Posture Available to a Human Being`,
     accent: "#2E6B50",
-    bg: "#EBF5EF",
+    bg: "#EAF4EF",
     verses: [
     {
       label: `Anchor`,
-      text: `The Lord is near to the brokenhearted and saves the crushed in spirit.`,
-      ref: `Psalm 34:18 — ESV`,
+      text: `Father, if you are willing, take this cup from me; yet not my will, but yours be done.`,
+      ref: `Luke 22:42 — NIV`,
     },
     {
-      label: `Jesus Wept`,
-      text: `Jesus wept.`,
-      ref: `John 11:35 — ESV`,
+      label: `The Mind of Christ`,
+      text: `Who, being in very nature God, did not consider equality with God something to be used to his own advantage; rather, he made himself nothing by taking the very nature of a servant, being made in human likeness. And being found in appearance as a man, he humbled himself by becoming obedient to death — even death on a cross!`,
+      ref: `Philippians 2:6–8 — NIV`,
     },
     {
-      label: `Hope in Grief`,
-      text: `But we do not want you to be uninformed, brothers, about those who are asleep, that you may not grieve as others do who have no hope.`,
-      ref: `1 Thessalonians 4:13 — ESV`,
+      label: `Submit to God`,
+      text: `Submit yourselves, then, to God. Resist the devil, and he will flee from you. Come near to God and he will come near to you.`,
+      ref: `James 4:7–8 — NIV`,
     }
     ],
     revelation: [
-    `What do you do with the empty chair at the table?`,
-    `For many families, December brings a particular kind of ache. It is the first Christmas without a father, a mother, a child or a friend. The family gathers, the food is on the table, the stories begin, and then comes a silence that everyone feels. Someone is missing.`,
-    `In Kenya, we know grief well. We know the long journeys to the village for burials, the funds raised in a hurry, the many people who come to sit with the family. And we know that when the crowd goes home and the new year begins, the house is quieter than before. December can make that quiet louder.`,
-    `If that is where you are, hear this first: God is not offended by your tears. "The Lord is near to the brokenhearted and saves the crushed in spirit." He does not stay away from sorrow. He draws near to it. The nearer your heart is to breaking, the nearer He is.`,
-    `Then look at Jesus at the tomb of Lazarus. He knew He was about to raise him. He knew that in a few minutes, the weeping would turn to wonder. And still, John records the shortest verse in the Bible: "Jesus wept." He did not rush past the grief or tell Mary and Martha that they should have more faith. He stood in it with them, and He wept. The God of the universe cried at a graveside.`,
-    `This is the Saviour whose birth we are preparing to celebrate. He is not a distant king who cannot understand what loss feels like. He is a man who has stood where you stand.`,
-    `Paul gives us a careful balance. He does not say we should not grieve. He says we should not grieve "as others do who have no hope." Christians still cry, but we cry with a horizon. Death is not the last chapter. Because Jesus rose, those who belong to Him will rise too, and the chair that is empty today is not empty for ever.`,
-    `So give yourself permission. Tell the story of the one you miss. Light a candle if that helps. Say their name at the table. Sit with the sadness, and then lift your eyes to the One who is near.`,
-    `And if you are the one beside someone who is grieving this December, don't rush to fix it. Do what Jesus did: come close, stay, and where you can, weep with them.`
+    `There is a garden at the foot of the Mount of Olives called Gethsemane, which means oil press. It is a fitting name for what happened there the night before the crucifixion, because what took place in that garden was the pressing of a human soul under the full weight of what God was asking of it. Jesus knelt on the ground and prayed the most honest prayer in all of Scripture: Father, if you are willing, take this cup from me. He did not perform acceptance. He did not manufacture a serenity He did not feel. He asked, with His whole heart, for a different way. And then He said the words that changed the course of all of history: yet not my will, but yours be done.`,
+    `This is submission. And it is nothing like what the word has come to mean in the popular imagination, which is passivity, resignation, the hollow compliance of someone who has given up caring about the outcome. Biblical submission is none of those things. It is the act of a person who cares deeply, who has felt the full weight of the cost, who has genuinely asked for another way, and who then, from a position of trust rather than defeat, places the outcome in the hands of a Father they believe is more trustworthy than their own preferences. Christ submitted not because He had no power to refuse. He submitted because He trusted the One who asked. That is the only submission that means anything.`,
+    `Philippians 2:6–8 gives us the full architecture of this moment. Christ was in very nature God. He had equality with the Father as a reality, not an aspiration. And He did not consider that equality something to be grasped or leveraged. He emptied Himself. He took the form of a servant. He became obedient to death, even death on a cross. The downward movement of the incarnation and the cross was not a defeat. It was the most deliberate, powerful, freely chosen act in the history of the universe. And James 4:7 draws the application for your own life: submit yourselves to God. The same posture that Christ inhabited in Gethsemane is the posture He is inviting you into. Not as a crushing of your will but as the alignment of it with a will that is infinitely wiser, infinitely more loving, and infinitely more capable of producing what you actually need.`,
+    `Notice the promise that follows in James: come near to God and He will come near to you. Submission is not the end of closeness. It is the doorway into it. You cannot know someone you are constantly resisting. Today, ask yourself where you have been holding on tightly to your own way, and open your hand.`
     ],
     prayers: [
-    `Lord, You see the empty chair in my heart. Thank You that You are near to the brokenhearted. Hold me in my grief, and give me hope that looks beyond the grave. Help me to remember with thanksgiving, to cry without shame, and to rest in Your nearness. Amen.`
+    `Father, I bring You the thing I have been gripping the hardest. I will be honest about what I want, as Jesus was honest in the garden. And then, like Him, I place it in Your hands. Not my will, but Yours. I trust that You are better than my plans. Amen.`
     ],
     amen: `In Jesus' name, Amen.`,
     practices: [
-    `Read John 11:17–44 and 1 Thessalonians 4:13–18. Notice what Jesus does before He raises Lazarus.`,
-    `Journal: write a short letter to the person you miss, or write down three things you are thankful to God for about them.`,
-    `Visit or call someone who is grieving. Don't try to explain anything. Just sit with them and listen.`
+    `Read Luke 22:39–46 aloud. Sit in the garden with Jesus for a few minutes before you move on.`,
+    `Journal: "What am I holding on to that I need to place in God's hands?" Write the honest request first, then write "Not my will, but yours."`,
+    `Pray Jesus's words from Gethsemane over one specific decision you are facing this week.`,
+    `Do one thing today that you would normally resist, as a small act of trust that God knows best.`
     ],
   },
 
@@ -103,45 +97,43 @@ const week_36: DayContent[] = [
     num: 3,
     abbr: "Wed",
     name: "Wednesday",
-    title: `When the Money Is Short`,
-    theme: `Philippians 4:11 · The Secret of Contentment`,
+    title: `The Living Word: Read the Bible Every Day`,
+    theme: `2 Timothy 3:16–17 · Scripture as God's Daily Voice`,
     accent: "#BF8B3A",
-    bg: "#FAF3E0",
+    bg: "#FBF4E6",
     verses: [
     {
       label: `Anchor`,
-      text: `Not that I am speaking of being in need, for I have learned in whatever situation I am to be content.`,
-      ref: `Philippians 4:11 — ESV`,
+      text: `All Scripture is God-breathed and is useful for teaching, rebuking, correcting and training in righteousness, so that the servant of God may be thoroughly equipped for every good work.`,
+      ref: `2 Timothy 3:16–17 — NIV`,
     },
     {
-      label: `Great Gain`,
-      text: `But godliness with contentment is great gain.`,
-      ref: `1 Timothy 6:6 — ESV`,
+      label: `A Lamp and a Light`,
+      text: `Your word is a lamp to my feet and a light to my path.`,
+      ref: `Psalm 119:105 — NIV`,
     },
     {
-      label: `More Than Things`,
-      text: `And he said to them, 'Take care, and be on your guard against all covetousness, for one's life does not consist in the abundance of his possessions.'`,
-      ref: `Luke 12:15 — ESV`,
+      label: `Living and Active`,
+      text: `For the word of God is alive and active. Sharper than any double-edged sword, it penetrates even to dividing soul and spirit, joints and marrow; it judges the thoughts and attitudes of the heart.`,
+      ref: `Hebrews 4:12 — NIV`,
     }
     ],
     revelation: [
-    `How do you keep Christmas when your pocket is empty?`,
-    `December in Kenya comes with its own bills. There is transport upcountry, gifts for the family, food for the visitors, new clothes for the children, and then the school fees and rent waiting in January. Many people begin the month already stretched. By the middle of it, some are borrowing, some are skipping meals so others can eat, and some are staying away from home because they are ashamed to arrive empty-handed.`,
-    `If that is you, hear me gently: the value of Christmas was never in the receipts. The first Christmas had no shopping. A poor couple, far from home, with a borrowed place to lay a newborn. And God said, "This is how My Son will come." Heaven's greatest gift arrived without a price tag and without a single decoration.`,
-    `Paul wrote about contentment from a prison cell. He said, "I have learned in whatever situation I am to be content." The word "learned" matters. Contentment is not natural. It is a skill we pick up, often through hard seasons. He goes on to say that he knew how to be brought low and how to abound. His peace was not in the amount. It was in the One who strengthened him.`,
-    `Contentment is not laziness, and it is not an excuse to stop working or planning. It does not mean pretending you have no needs. It means refusing to measure your worth by what you can afford to display. Jesus warned, "Be on your guard against all covetousness, for one's life does not consist in the abundance of his possessions." You are more than your bank balance.`,
-    `There is also freedom in this. Much of our December stress comes from comparison: what a cousin brought, what the neighbour wore, what social media says a good Christmas should look like. Contentment lets us ask a different question. Not "How do I match them?" but "What does God want me to do with what I have?"`,
-    `And what you have is probably more than it feels. A meal shared with love is richer than a feast eaten in silence. A phone call, a handwritten note, an afternoon of your time. These are gifts too. "Godliness with contentment is great gain."`,
-    `If the need is genuinely pressing, don't suffer alone. Tell a trusted friend, your cell group leader or your pastor. The church is meant to be a family, and families carry one another.`
+    `The Bible is unlike any other book in existence, not because of its literary quality, though that is extraordinary, but because of what 2 Timothy 3:16 claims about its origin: God-breathed. The Greek word is theopneustos, meaning every word is exhaled by God Himself. Which means that when you open Scripture, you are not reading about God from a historical distance. You are in the room where He is speaking. Right now. To you. This is not metaphor. It is the nature of a living Word from a living God.`,
+    `This is why reading the Bible daily is not a religious duty to be ticked off a list. It is the primary channel through which God speaks into your specific life, your specific circumstances, and your specific questions. The person who reads Scripture irregularly, only when they feel they need it, only on Sundays, only in crisis, is like a person who only listens to their closest friend occasionally. The relationship exists, but it cannot deepen. Daily reading is the commitment to the conversation. And the conversation is where intimacy with God is built.`,
+    `Hebrews 4:12 gives us the most striking description of what Scripture actually does when you read it. It penetrates. It divides. It judges the thoughts and attitudes of the heart. This is not comfortable language, and that is the point. The Word of God is not designed to confirm you in your current condition. It is designed to get inside you and do surgical work that nothing else can do. A Christian who does not read the Bible daily is a Christian who has refused the most powerful tool God has given them for transformation.`,
+    `Psalm 119:105 reminds us what the Word is for in ordinary life: a lamp to my feet, not a floodlight for the whole journey. It gives enough light for the next step. You do not need to understand the whole Bible this week. You need to read one passage, ask what it says about God and what it asks of you, and then do the next thing it shows you.`,
+    `Start today. Read a chapter. Let it penetrate. If you are not sure where to begin, start with the Gospel of John, one chapter a day, and let the voice of Jesus become familiar to you.`
     ],
     prayers: [
-    `Father, You know every shilling I have and every need I carry. Teach me the secret of contentment. Free me from comparison, from shame and from the pressure to look prosperous. Provide for what I truly need, and let me give with joy from what I have. Amen.`
+    `Lord, thank You that You have spoken and that Your Word is alive. Open my eyes as I read. Let me hear Your voice and not only see the words. Do the work in me that only Your Word can do, and give me hunger for it every day. Amen.`
     ],
     amen: `In Jesus' name, Amen.`,
     practices: [
-    `Read Philippians 4:10–19 and Luke 12:13–21. Compare what Paul says about "enough" with what the rich fool says.`,
-    `Journal: "What does a meaningful Christmas look like for me with what I have?" Write down three low-cost ways to express love this week.`,
-    `If you can, quietly help one person with a real need. If you are the one in need, tell one trusted person today.`
+    `Read John 1 today. Before you start, pray: "Speak, Lord, I am listening."`,
+    `Choose a fixed time and place for daily reading this week, and put it in your phone as a reminder.`,
+    `Write down one verse from today's reading that spoke to you, and keep it where you will see it.`,
+    `After reading, ask three questions: What does this say about God? What does it say about me? What is my next step?`
     ],
   },
 
@@ -149,45 +141,42 @@ const week_36: DayContent[] = [
     num: 4,
     abbr: "Thu",
     name: "Thursday",
-    title: `Singing at Midnight`,
-    theme: `Acts 16:25 · Joy in the Dark`,
+    title: `Worship: The Posture That Precedes Everything`,
+    theme: `Romans 12:1 · Daily, Private, Whole-Life Worship`,
     accent: "#5A2D82",
     bg: "#F5EEFA",
     verses: [
     {
       label: `Anchor`,
-      text: `About midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them.`,
-      ref: `Acts 16:25 — ESV`,
+      text: `Therefore, I urge you, brothers and sisters, in view of God's mercy, to offer your bodies as a living sacrifice, holy and pleasing to God — this is your true and proper worship.`,
+      ref: `Romans 12:1 — NIV`,
     },
     {
-      label: `Sowing in Tears`,
-      text: `Those who sow in tears shall reap with shouts of joy! He who goes out weeping, bearing the seed for sowing, shall come home with shouts of joy, bringing his sheaves with him.`,
-      ref: `Psalm 126:5–6 — ESV`,
+      label: `Spirit and Truth`,
+      text: `Yet a time is coming and has now come when the true worshippers will worship the Father in the Spirit and in truth, for they are the kind of worshippers the Father seeks.`,
+      ref: `John 4:23 — NIV`,
     },
     {
-      label: `Fullness of Joy`,
-      text: `You make known to me the path of life; in your presence there is fullness of joy; at your right hand are pleasures forevermore.`,
-      ref: `Psalm 16:11 — ESV`,
+      label: `Come, Let Us Worship`,
+      text: `Come, let us sing for joy to the Lord; let us shout aloud to the Rock of our salvation. Let us come before him with thanksgiving and extol him with music and song. Come, let us bow down in worship, let us kneel before the Lord our Maker.`,
+      ref: `Psalm 95:1–2, 6 — NIV`,
     }
     ],
     revelation: [
-    `What does a person sing when they are in prison?`,
-    `Paul and Silas had done nothing wrong. They had cast a spirit out of a young woman, and the people who profited from her condition dragged them before the magistrates. They were beaten, thrown into the inner cell and fastened in stocks. Their backs were bleeding. It was dark, cold and unjust.`,
-    `And Luke tells us, "About midnight Paul and Silas were praying and singing hymns to God." Midnight. The darkest hour. Their circumstances had not changed. The chains were still on. But they sang.`,
-    `Why? Because their joy was not located in their surroundings. It was in the presence of God, and no cell can lock that out. "In your presence there is fullness of joy," David wrote. Not in the absence of trouble, but in the presence of God.`,
-    `Notice something else. "The prisoners were listening to them." Other people in the dark were watching how these two responded. Your faith in a hard season is never only for you. Someone is listening: a child who watches how you handle a loss, a colleague who sees how you cope with a bad boss, a neighbour who wonders how you can still pray. Joy in the dark is one of the strongest sermons there is.`,
-    `Then the earthquake came, and the doors opened, and the jailer and his family heard the gospel and were baptised that same night. We should be careful not to turn this into a formula. Singing is not a way to force God to open a door. Often He doesn't, at least not that night. But in this story, as in many lives, the song reached the jailer before the earthquake did.`,
-    `Psalm 126 gives a similar picture from the farm: "He who goes out weeping, bearing the seed for sowing, shall come home with shouts of joy." Farmers know that sowing is a hard, tearful business in a dry season. You plant before you see anything. The joy is real, but it comes with the harvest, and it comes to those who kept sowing.`,
-    `What are you sowing in tears right now? A marriage, a child, a business, a ministry, a prayer you have prayed for years. Don't stop. Sing a little in the dark. The harvest is not cancelled. It is simply not yet.`
+    `Most Christians have been taught that worship is what happens on Sunday mornings during the music portion of a church service. This is not wrong, but it is catastrophically incomplete. Romans 12:1 defines worship in terms that have nothing to do with music and everything to do with your body, your daily choices, and your entire life. Offer your bodies as a living sacrifice: this is your true and proper worship. The Greek word for worship here is latreia, which means service, devotion, the full orientation of a life. Worship, biblically understood, is not an activity you do. It is a posture you inhabit.`,
+    `Jesus's conversation with the Samaritan woman in John 4 gives us the two indispensable qualities of genuine worship: spirit and truth. In spirit, meaning it is real, it comes from the inside, it is not performance for an audience. In truth, meaning it is anchored in the actual reality of who God is, not a projection of who we want Him to be. Worship that is only emotional but not truthful becomes manipulation. Worship that is only truthful but not spiritual becomes theology. The Father seeks the integration of both: a heart genuinely moved by a God accurately known.`,
+    `Notice the phrase that opens Romans 12:1: in view of God's mercy. Worship is never where the Christian life begins. It is the response to what God has already done. We do not worship in order to be accepted. We worship because we have been accepted, forgiven, and loved at great cost. The more clearly you see the mercy, the more naturally worship rises.`,
+    `And because worship is a posture, it can fill an ordinary day. Thanking God quietly in the middle of work. Singing in the kitchen or the car. Doing a small task honestly and well because He sees. Stopping to say, "You are good," when nothing special is happening. Psalm 95 invites us to bow down and kneel, to let the body say what the heart means. The Sunday gathering is the shared expression of a worship that has been going on all week.`
     ],
     prayers: [
-    `Lord, I am in a midnight season, and I do not have the strength to sing alone. Put a song in my mouth. Help me to praise You in the dark, and let someone near me see that You are real. Remind me that the harvest is coming. Amen.`
+    `Father, I offer You my whole day, not only my singing. Take my work, my words and my choices as worship to You. Make my worship real, from the inside, and true to who You are. I come because of Your mercy, and I worship You. Amen.`
     ],
     amen: `In Jesus' name, Amen.`,
     practices: [
-    `Read Acts 16:16–34 and Psalm 126. Notice who was listening, and what happened because of the song.`,
-    `Journal: "What am I sowing in tears right now?" Write it down, then write: "I will keep sowing."`,
-    `Choose one hymn or worship song that has carried you through a hard time. Sing it aloud today, even in a whisper, even if you don't feel like it.`
+    `Read Psalm 95 aloud. Choose one line and let it become your prayer today.`,
+    `Play one worship song in private, with no one watching, and sing along from your heart.`,
+    `Choose one ordinary task today and do it deliberately as worship to God.`,
+    `Before bed, name three things God did today that you can thank Him for.`
     ],
   },
 
@@ -195,46 +184,42 @@ const week_36: DayContent[] = [
     num: 5,
     abbr: "Fri",
     name: "Friday",
-    title: `Karibu: Making Room for the Stranger`,
-    theme: `Hebrews 13:2 · The Open Door`,
+    title: `Prayer: The Breath of the Christian Life`,
+    theme: `Matthew 6:6 · Daily Conversation with Your Father`,
     accent: "#7A1A1A",
-    bg: "#FAF0F0",
+    bg: "#FAEEEE",
     verses: [
     {
       label: `Anchor`,
-      text: `Do not neglect to show hospitality to strangers, for thereby some have entertained angels unawares.`,
-      ref: `Hebrews 13:2 — ESV`,
+      text: `But when you pray, go into your room, close the door and pray to your Father, who is unseen. Then your Father, who sees what is done in secret, will reward you.`,
+      ref: `Matthew 6:6 — NIV`,
     },
     {
-      label: `Seek Hospitality`,
-      text: `Contribute to the needs of the saints and seek to show hospitality.`,
-      ref: `Romans 12:13 — ESV`,
+      label: `Do Not Be Anxious`,
+      text: `Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God. And the peace of God, which transcends all understanding, will guard your hearts and your minds in Christ Jesus.`,
+      ref: `Philippians 4:6–7 — NIV`,
     },
     {
-      label: `Who Cannot Repay`,
-      text: `But when you give a feast, invite the poor, the crippled, the lame, the blind, and you will be blessed, because they cannot repay you.`,
-      ref: `Luke 14:13–14 — ESV`,
+      label: `Without Ceasing`,
+      text: `Rejoice always, pray continually, give thanks in all circumstances; for this is God's will for you in Christ Jesus.`,
+      ref: `1 Thessalonians 5:16–18 — NIV`,
     }
     ],
     revelation: [
-    `Who will sit at your table this Christmas that has nowhere else to go?`,
-    `We are a hospitable people. In many Kenyan homes, a visitor is never allowed to leave without tea, and often without a meal. Someone arrives unannounced, and the chai is on before they have found a seat. "Karibu" is more than a word. It is a way of life.`,
-    `The Bible takes that instinct and lifts it higher. "Do not neglect to show hospitality to strangers, for thereby some have entertained angels unawares." The writer is thinking of Abraham, who ran to meet three travellers at his tent, hurried to prepare a meal, and found that he had hosted the Lord Himself. When we open the door to a stranger, we do not know whom we are welcoming.`,
-    `Look at the way Paul puts it in Romans: "seek to show hospitality." Seek. It is something we pursue, not just something we do when the guest arrives. We look around for who might need a place.`,
-    `And who might that be this December? The student who cannot afford to travel home. The widow whose children are abroad. The new person at church who knows no one. The colleague who just moved to Nairobi and has no family within a hundred kilometres. The neighbour who lives alone and goes quiet when the festive season arrives. The man who has fallen on hard times and is too proud to ask.`,
-    `Jesus takes it further still. When we invite our friends and family, we are often paid back with an invitation in return. That's fine, but it is not what He highlights. "When you give a feast, invite the poor, the crippled, the lame, the blind, and you will be blessed, because they cannot repay you." He wants us to practise a generosity that expects nothing back, because it mirrors the way He loved us.`,
-    `Remember that the first Christmas was a story about a family who needed a place to stay. The One who was born in a borrowed stable now invites us to open our homes to those who are looking for one.`,
-    `Hospitality does not require a big house or a big budget. A plate of rice and beans, a cup of tea, a chair and a listening ear will do. What matters is that someone knows they were wanted.`,
-    `So who is one person you can invite this month? Pray for a name, and then pick up the phone.`
+    `If Scripture is God speaking to you, prayer is you speaking to God, and together they form the conversation that is the Christian life. Remove either side of that conversation and what remains is not relationship; it is religion. Jesus does not say "if you pray" in Matthew 6:6. He says "when you pray." It is assumed, expected, built into the architecture of what it means to follow Him. Prayer is not a spiritual bonus for the especially devout. It is the breath of the Christian life. You stop breathing, you die. You stop praying, something in your spiritual life begins to suffocate.`,
+    `1 Thessalonians 5:17 has puzzled believers across centuries: pray continually. How is that possible for a person with a job, a family, a full life? The answer is that Paul is not describing the posture of your body but the orientation of your spirit. To pray continually is to live with your spirit turned toward God, carrying an ongoing awareness of His presence into everything you do, so that any moment can become a moment of prayer. The formal, dedicated prayer time is the anchor. The continual prayer is the atmosphere. Both are necessary.`,
+    `Philippians 4:6–7 shows what prayer does with our worries. It does not promise that every request will be answered the way we hope. It promises something that sounds smaller but is greater: the peace of God, which guards our hearts and minds. When we hand the anxious thing to God by name, with thanksgiving, something shifts. The problem may remain, but we are no longer carrying it alone.`,
+    `Do not worry about praying beautifully. Jesus warns against performance in prayer. Go into your room, close the door, and talk to your Father who is unseen and who sees in secret. Say what is true. Say it plainly. A short honest prayer prayed every day will do more for your knowing of God than a long impressive one prayed once in a while.`
     ],
     prayers: [
-    `Lord Jesus, You were once a guest in other people's homes and You were born in a place that was not your own. Open my eyes to those who have nowhere to go this season. Give me a generous heart and an open door. Let my table be a place where people feel You are near. Amen.`
+    `Father, thank You that I can come to You at any time, in any place, with anything. Teach me to pray, not to impress, but to speak honestly to a Father who listens. Turn my anxious thoughts into prayers today, and let Your peace guard my heart. Amen.`
     ],
     amen: `In Jesus' name, Amen.`,
     practices: [
-    `Read Genesis 18:1–8 and Luke 14:7–14. Notice how Abraham treated three strangers, and whom Jesus tells us to invite.`,
-    `Journal: "Who might be alone this December?" Write down at least three names, then choose one to invite or visit.`,
-    `Invite someone to a meal, a church service or a cup of tea this week. Make it simple, make it warm, and don't make it about impressing anyone.`
+    `Set aside ten quiet minutes today. Close the door, put the phone away, and speak to your Father.`,
+    `Write down the three things that weigh on you most. Pray over each one with thanksgiving, then write "Given to God" beside it.`,
+    `Use a trigger today (a meal, a journey, a waiting moment) to pray a one-sentence prayer.`,
+    `Ask one person how you can pray for them this week, and pray for them before you sleep.`
     ],
   },
 
@@ -242,46 +227,42 @@ const week_36: DayContent[] = [
     num: 6,
     abbr: "Sat",
     name: "Saturday",
-    title: `A Joy Worth Sharing`,
-    theme: `Luke 15:6–7 · Rejoice With Me`,
+    title: `Solitude & Fasting: Making Space for God`,
+    theme: `Mark 1:35 · The Disciplines of Subtraction`,
     accent: "#2C3E5A",
-    bg: "#EEF2F7",
+    bg: "#EDF0F6",
     verses: [
     {
       label: `Anchor`,
-      text: `And when he comes home, he calls together his friends and his neighbors, saying to them, 'Rejoice with me, for I have found my sheep that was lost.'`,
-      ref: `Luke 15:6 — ESV`,
+      text: `When you fast, do not look sombre as the hypocrites do, for they disfigure their faces to show others they are fasting. Truly I tell you, they have received their reward in full. But when you fast, put oil on your head and wash your face, so that it will not be obvious to others that you are fasting, but only to your Father, who is unseen; and your Father, who sees what is done in secret, will reward you.`,
+      ref: `Matthew 6:16–18 — NIV`,
     },
     {
-      label: `Joy in Heaven`,
-      text: `Just so, I tell you, there will be more joy in heaven over one sinner who repents than over ninety-nine righteous persons who need no repentance.`,
-      ref: `Luke 15:7 — ESV`,
+      label: `Jesus in Solitude`,
+      text: `Very early in the morning, while it was still dark, Jesus got up, left the house and went off to a solitary place, where he prayed.`,
+      ref: `Mark 1:35 — NIV`,
     },
     {
-      label: `Declare It`,
-      text: `Declare his glory among the nations, his marvelous works among all the peoples!`,
-      ref: `Psalm 96:3 — ESV`,
+      label: `The Fast God Chooses`,
+      text: `Is not this the kind of fasting I have chosen: to loose the chains of injustice and untie the cords of the yoke, to set the oppressed free and break every yoke?`,
+      ref: `Isaiah 58:6 — NIV`,
     }
     ],
     revelation: [
-    `What happens in heaven when one person comes home to God?`,
-    `Jesus tells a story about a shepherd with a hundred sheep. One goes missing. The shepherd leaves the ninety-nine, goes out to look for it, finds it, puts it on his shoulders, and carries it home. Then comes the part we sometimes overlook. He doesn't quietly return to his routine. He calls his friends and neighbours together and says, "Rejoice with me, for I have found my sheep that was lost."`,
-    `He throws a celebration. A found sheep is worth a party.`,
-    `And Jesus says, "There will be more joy in heaven over one sinner who repents." Think about that. Somewhere, today, a prodigal is coming home, a stubborn heart is softening, a young man is praying for the first time. And heaven is not neutral about it. Heaven is glad. The angels are celebrating, and the Shepherd is rejoicing.`,
-    `That changes how we see evangelism. For many of us, sharing the gospel feels like a duty, or an awkward conversation we try to avoid. But look at it from the Shepherd's side. It is not a burden. It is an invitation to join in the greatest joy in the universe.`,
-    `December is a gift for this. People who rarely go to church will come at Christmas. Families gather. Relatives who haven't spoken in months sit under one roof. Many hearts that are usually closed are, for a few days, a little more open. A simple invitation, "Will you come with me on Sunday?", may be the doorway someone has been waiting for.`,
-    `You do not need to be a preacher. Tell your story in your own words. Say what Jesus has done in your life, and what He means to you. Share the hope you carry. Psalm 96 says, "Declare his glory among the nations, his marvelous works among all the peoples." Declaring is just telling people what you have seen.`,
-    `Who is your "one lost sheep"? A friend, a cousin, a workmate, a neighbour you have been praying for. Don't give up on them. The Shepherd didn't. And don't be afraid of their reaction. You are not responsible for the result. You are responsible for the invitation.`,
-    `When someone does come home, celebrate. Tell the church. Call your friends. Throw the party. Heaven already has.`
+    `We live in the noisiest moment in human history. The average person encounters more information in a single day than a person in the medieval world encountered in a lifetime. Into this noise, God still speaks, in a still small voice, in a whisper, in the gentle prompting that gets drowned out if you are never quiet. Solitude is not loneliness. It is not the absence of people. It is the intentional creation of a space where the only voice you are listening for is God's. Jesus, with more purpose to accomplish and more pressure on Him than any human who ever lived, still made time for solitary places. If He needed it, you need it.`,
+    `Fasting is perhaps the most neglected and most misunderstood of all the spiritual disciplines. It is not a diet. It is not a spiritual technique for getting what you want from God faster. Fasting is the physical declaration that there is a hunger in you that food cannot satisfy. When you fast, your body's hunger becomes a physical prayer: every time your stomach signals emptiness, it is a reminder of your spiritual dependence. And what Jesus assumes in Matthew 6:16, not "if you fast" but "when you fast," tells us that He expected His followers to fast. It is a discipline He practised and anticipated we would practise.`,
+    `Both disciplines are subtraction. We take away noise, or food, or a screen, not because those things are evil, but to make room. Isaiah 58 adds a needed warning: fasting that stays only in the stomach has missed the point. The fast God chooses leads outward, to justice, to freeing the burdened, to caring for the person in need. Done rightly, the emptiness we create is filled with God and then overflows to others.`,
+    `You do not have to begin with a long fast or a mountaintop retreat. Begin small. Rise a little earlier than the house. Turn off the noise for twenty minutes. Skip one meal and spend that time in prayer. Keep it between you and your Father who sees in secret, and see what He says in the quiet. (If you have a medical condition, speak to your doctor before fasting from food.)`
     ],
     prayers: [
-    `Good Shepherd, thank You for searching for me when I was lost. Give me Your heart for the people who are still far from You. Open a door this week for me to share Your love, and give me the courage to walk through it. Let me rejoice with heaven when a sinner comes home. Amen.`
+    `Lord, my life is loud, and I rarely stop long enough to hear You. Help me to make room. Draw me into quiet, like Jesus in the early morning. Where I am hungry for things that do not satisfy, let me be hungry for You. Speak, and let me listen. Amen.`
     ],
     amen: `In Jesus' name, Amen.`,
     practices: [
-    `Read Luke 15:1–10 slowly. Notice how many times the word "rejoice" appears, and who is rejoicing.`,
-    `Journal: "Who is my one lost sheep?" Write the name down and pray for that person by name each day this week.`,
-    `Invite one person to church this Christmas season. Keep it simple and warm, and don't pressure them if they say no.`
+    `Go to a quiet place today, even for fifteen minutes. Phone off. Sit, breathe, and ask: "Lord, what do You want to say to me?"`,
+    `Choose one thing to fast from for a day or a meal (food, social media, television) and use that time to pray.`,
+    `Read Mark 1:29–39 and notice what Jesus did before the crowds came to Him.`,
+    `Write down what you heard in the quiet, and one thing you will do about it.`
     ],
   },
 
@@ -289,45 +270,42 @@ const week_36: DayContent[] = [
     num: 7,
     abbr: "Sun",
     name: "Sunday",
-    title: `Rejoice, and Again I Say Rejoice`,
-    theme: `Philippians 4:4–7 · The God Who Sings Over You`,
+    title: `Fellowship: You Were Not Made to Walk Alone`,
+    theme: `Hebrews 10:24–25 · Knowing God Together`,
     accent: "#8A2040",
-    bg: "#FAF0F4",
+    bg: "#F9EDF1",
     verses: [
     {
       label: `Anchor`,
-      text: `Rejoice in the Lord always; again I will say, Rejoice.`,
-      ref: `Philippians 4:4 — ESV`,
+      text: `And let us consider how we may spur one another on toward love and good deeds, not giving up meeting together, as some are in the habit of doing, but encouraging one another — and all the more as you see the Day approaching.`,
+      ref: `Hebrews 10:24–25 — NIV`,
     },
     {
-      label: `The Peace of God`,
-      text: `Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.`,
-      ref: `Philippians 4:6–7 — ESV`,
+      label: `Devoted to One Another`,
+      text: `They devoted themselves to the apostles' teaching and to fellowship, to the breaking of bread and to prayer.`,
+      ref: `Acts 2:42 — NIV`,
     },
     {
-      label: `He Sings Over You`,
-      text: `The Lord your God is in your midst, a mighty one who will save; he will rejoice over you with gladness; he will quiet you by his love; he will exult over you with loud singing.`,
-      ref: `Zephaniah 3:17 — ESV`,
+      label: `Two Are Better`,
+      text: `Two are better than one, because they have a good return for their labour: if either of them falls down, one can help the other up. But pity anyone who falls and has no one to help them up.`,
+      ref: `Ecclesiastes 4:9–10 — NIV`,
     }
     ],
     revelation: [
-    `Did you know that God sings?`,
-    `We spend so much of our lives wondering what God thinks of us. We assume that He is disappointed, or distant, or tired of our repeated failures. And then we read Zephaniah: "The Lord your God is in your midst, a mighty one who will save; he will rejoice over you with gladness; he will quiet you by his love; he will exult over you with loud singing."`,
-    `He rejoices over you. He quiets you by His love. He sings over you. Just as a mother sings softly over a restless child, our God stands over His people and sings.`,
-    `Hold that thought as we look at Paul's command: "Rejoice in the Lord always; again I will say, Rejoice." Paul writes these words from prison, so this is not the cheerfulness of a man with an easy life. Notice also where he places the joy: "in the Lord." Not in the season, not in the circumstances, not in the gifts or the guests. In the Lord, who does not change.`,
-    `And then he tells us how to live it out. "Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God." Joy and anxiety cannot live in the same room for long. So we hand over the anxiety. We name each worry before God and thank Him in advance for how He will carry it.`,
-    `The promise that follows is one of the loveliest in Scripture: "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus." The word "guard" is a military word. Peace stands at the gate of your heart like a sentry, keeping out fear and worry.`,
-    `Look back over the week. We saw that joy is not the same as happiness. We sat with the empty chair, and learned that God is near to the brokenhearted. We learned contentment when the money is short, and the courage to sing at midnight. We opened our doors to strangers and our mouths to those who are lost. All of it flows from the same source: a God who rejoices over us.`,
-    `So as you gather with His people today, let the singing be real. Not performed, but received. Let yourself be loved. And then walk into the week ahead, a week closer to Christmas, with your hands open and your heart steady. The Lord is in your midst, and He is singing.`
+    `We have spent the week on the disciplines you practise with God: surrender, Scripture, worship, prayer, silence. Today we meet the discipline you cannot practise alone. The Christian life was never designed to be lived in private. From the first days of the church, those who followed Jesus devoted themselves to one another: to teaching, to fellowship, to sharing meals, to prayer. Knowing God is deeply personal, but it is never merely individual.`,
+    `Hebrews 10:24–25 is written to people who were tempted to drift. It does not say, "Meet together because you must." It says, consider how you may spur one another on. Gathering is not about attendance. It is about encouragement. Someone in that room is carrying something heavy, and your presence, your word, your prayer may be what carries them through the week. And someone in that room has a word for you. You will know God more fully in the company of others who know Him than you ever will on your own.`,
+    `Ecclesiastes puts it plainly: if one falls, the other can lift them up. Pity the person who falls with no one beside them. Many believers have stopped growing not because they stopped believing but because they stopped belonging. They know about God, but they have no one to pray with, no one to ask the honest question, no one to say, "I noticed you were not yourself this week."`,
+    `So as this week closes, bring everything together. Know Him (Monday). Yield to Him (Tuesday). Listen to Him (Wednesday). Worship Him (Thursday). Talk with Him (Friday). Make room for Him (Saturday). And walk with His people (today). None of these earns anything. Each one is a way of staying close to the One who already holds you.`
     ],
     prayers: [
-    `Father, thank You that You rejoice over me with singing. Quiet my heart with Your love. I hand You my worries, one by one, and I thank You for how You will carry them. Let Your peace stand guard over my heart and mind, and let Your joy be my strength this week. Amen.`
+    `Father, thank You that You did not leave me to walk alone. Place me among Your people, and make me an encouragement to someone this week. Soften my heart where I have drifted, and bind us together in love. Keep drawing me to know You more. Amen.`
     ],
     amen: `In Jesus' name, Amen.`,
     practices: [
-    `Read Zephaniah 3:14–20 and Philippians 4:4–9 aloud. Let the picture of God singing over you sink in.`,
-    `Journal: "What worry am I handing to God today?" Write it down, write "thank You" next to it, and tear off or cross out the page as a sign of release.`,
-    `Sing or play one song of praise today, and encourage someone around you with the words of Philippians 4:4.`
+    `Gather with your church family today, with the aim of encouraging someone, not only receiving.`,
+    `Contact one believer you have not spoken to in a while and ask how you can pray for them.`,
+    `Identify one person or small group with whom you can pray or read Scripture regularly, and invite them.`,
+    `Review the week: choose the one discipline that helped you most, and commit to it for the next seven days.`
     ],
   },
 ];
