@@ -7,6 +7,8 @@ import Navbar from "@/components/Navbar";
 import { DaySidebar } from "@/components/week/DaySidebar";
 import { VerseCard } from "@/components/week/VerseCard";
 import { DayPractices } from "@/components/week/DayPractices";
+import { CardPhoto } from "@/components/ui/CardPhoto";
+import { placeholderPhoto } from "@/lib/card-image";
 import { ThemeBadge } from "@/components/ui/ThemeBadge";
 import { ProgressBar } from "@/components/ui/ProgressBar";
 import { ReadingProgress } from "@/components/ui/ReadingProgress";
@@ -139,6 +141,7 @@ export function DayReader({ meta, days, initialDay }: Props) {
         background: "var(--hero)", color: "var(--hero-t)",
         padding: "90px 24px 52px", position: "relative", overflow: "hidden",
       }}>
+        <CardPhoto src={placeholderPhoto(`week-${meta.id}`, 1600, 800)} scrim="strong" />
         <div style={{ maxWidth: 800, margin: "0 auto", position: "relative", zIndex: 1 }}>
           <a href="/" style={{
             display: "inline-block", fontSize: 12, fontWeight: 700,

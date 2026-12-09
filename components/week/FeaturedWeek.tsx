@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { shadeColor } from "@/lib/utils";
 import type { WeekMeta } from "@/lib/weeks";
+import { CardPhoto } from "@/components/ui/CardPhoto";
+import { placeholderPhoto } from "@/lib/card-image";
 
 interface Props {
   week: WeekMeta;
@@ -33,6 +35,7 @@ export function FeaturedWeek({ week, days, nextDay }: Props) {
       className="fw"
       style={{ background: `linear-gradient(135deg, ${dark} 0%, ${darker} 100%)` }}
     >
+      <CardPhoto src={placeholderPhoto(`week-${week.id}`, 1400, 900)} scrim="strong" />
       <div className="fw-inner">
         <div className="fw-main">
           <span className="fw-kicker">This week · {week.subtitle}</span>
