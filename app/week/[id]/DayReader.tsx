@@ -16,6 +16,7 @@ import { SectionLabel } from "@/components/ui/SectionLabel";
 import { Button } from "@/components/ui/button";
 import ShareButton from "@/components/ShareButton";
 import { ReflectionWall } from "@/components/community/ReflectionWall";
+import { MyNotes } from "@/components/notes/MyNotes";
 import { SaveProgressNudge } from "@/components/save/SaveProgressNudge";
 import { useProgress } from "@/hooks/useProgress";
 import { useToast } from "@/hooks/useToast";
@@ -425,6 +426,13 @@ export function DayReader({ meta, days, initialDay }: Props) {
             <SectionLabel label="Daily Practices" color={day.accent} />
             <DayPractices practices={day.practices} accent={day.accent} />
           </section>
+
+          {/* Private notes */}
+          <MyNotes
+            weekId={weekId}
+            dayNum={day.num}
+            prompt={day.practices.find(p => p.startsWith("Journal:"))?.replace(/^Journal:\s*/, "")}
+          />
 
           {/* Community */}
           <section style={{ marginBottom: "1.75rem" }}>

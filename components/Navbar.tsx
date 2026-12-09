@@ -120,6 +120,17 @@ export default function Navbar() {
             Blog
           </Link>
           <Link
+            href="/groups"
+            style={{
+              fontSize: 11, fontWeight: 700,
+              letterSpacing: ".1em", textTransform: "uppercase",
+              color: linkColor, textDecoration: "none",
+              transition: "color .3s",
+            }}
+          >
+            Groups
+          </Link>
+          <Link
             href="/#subscribe"
             style={{
               fontSize: 11, fontWeight: 700,
