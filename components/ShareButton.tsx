@@ -9,9 +9,9 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Share2 } from "lucide-react";
 
-interface Props { title: string; text: string; url?: string; }
+interface Props { title: string; text: string; url?: string; className?: string; }
 
-export default function ShareButton({ title, text, url }: Props) {
+export default function ShareButton({ title, text, url, className }: Props) {
   const [copied, setCopied] = useState(false);
   const shareUrl = url || (typeof window !== "undefined" ? window.location.href : "");
   const shareText = `${title}\n\n${text.slice(0, 120)}...\n\n${shareUrl}`;
@@ -30,7 +30,7 @@ export default function ShareButton({ title, text, url }: Props) {
         <Button
           variant="outline"
           size="sm"
-          className="gap-1.5 text-xs font-bold tracking-wide uppercase"
+          className={`gap-1.5 text-xs font-bold tracking-wide uppercase ${className ?? ""}`}
         >
           <Share2 className="h-3.5 w-3.5" />
           {copied ? "Copied!" : "Share"}

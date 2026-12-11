@@ -2,7 +2,7 @@
 "use client";
 import { useState, useCallback, useEffect } from "react";
 import Link from "next/link";
-import { Clock, Share2 } from "lucide-react";
+import { Clock } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import { DaySidebar } from "@/components/week/DaySidebar";
 import { VerseCard } from "@/components/week/VerseCard";
@@ -115,36 +115,21 @@ export function DayReader({ meta, days, initialDay }: Props) {
   const dayDone = isDone(day.num);
   const readMinutes = getReadMinutes(day);
 
-  const handleShareDay = async () => {
-    const shareUrl = `${window.location.origin}/week/${weekId}/day/${day.num}`;
-    const shareText = `${day.title} — Walking With God`;
-    if (typeof navigator !== "undefined" && navigator.share) {
-      try {
-        await navigator.share({ title: shareText, text: `${shareText}\n${shareUrl}` });
-      } catch {
-        // user cancelled the native share sheet
-      }
-    } else {
-      try {
-        await navigator.clipboard.writeText(shareUrl);
-        toast({ description: "Link copied to clipboard", duration: 4000 });
-      } catch {}
-    }
-  };
-
   return (
     <>
       <ReadingProgress />
       <Navbar />
 
       {/* WEEK HERO */}
-      <header style={{
+      <header className="dr-hero" style={{
         background: "var(--hero)", color: "var(--hero-t)",
         padding: "90px 24px 52px", position: "relative", overflow: "hidden",
       }}>
-        <CardPhoto src={placeholderPhoto(`week-${meta.id}`, 1600, 800)} scrim="strong" />
+        <div className="dr-hero-photo" style={{ position: "absolute", inset: 0 }}>
+          <CardPhoto src={placeholderPhoto(`week-${meta.id}`, 1600, 800)} scrim="strong" />
+        </div>
         <div style={{ maxWidth: 800, margin: "0 auto", position: "relative", zIndex: 1 }}>
-          <a href="/" style={{
+          <a href="/" className="dr-hero-back" style={{
             display: "inline-block", fontSize: 12, fontWeight: 700,
             letterSpacing: ".08em", textTransform: "uppercase",
             color: "var(--hero-a)", textDecoration: "none",
@@ -152,32 +137,32 @@ export function DayReader({ meta, days, initialDay }: Props) {
           }}>
             ← All Weeks
           </a>
-          <div style={{
+          <div className="dr-hero-extra" style={{
             fontSize: 11, fontWeight: 700, letterSpacing: ".2em",
             textTransform: "uppercase", color: "var(--hero-a)", marginBottom: 8,
           }}>
             {meta.subtitle}
           </div>
-          <h1 style={{
+          <h1 className="dr-hero-title" style={{
             fontFamily: "'Cormorant Garamond',Georgia,serif",
             fontSize: "clamp(2rem,5vw,3.2rem)",
             fontWeight: 300, lineHeight: 1.18, marginBottom: 10,
           }}>
             {meta.title}
           </h1>
-          <p style={{
+          <p className="dr-hero-extra" style={{
             fontFamily: "'Cormorant Garamond',Georgia,serif",
             fontSize: "1rem", fontStyle: "italic",
             color: "var(--hero-a)", opacity: .8, marginBottom: 22,
           }}>
             &ldquo;{meta.heroVerse}&rdquo; — {meta.heroRef}
           </p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 22 }}>
+          <div className="dr-hero-extra" style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 22 }}>
             {meta.themes.map(t => (
               <ThemeBadge key={t.label} theme={t} showDays />
             ))}
           </div>
-          <div style={{ maxWidth: 380 }}>
+          <div className="dr-hero-extra" style={{ maxWidth: 380 }}>
             <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 5 }}>
               <span style={{
                 fontSize: 11, color: "var(--hero-a)",
@@ -211,104 +196,68 @@ export function DayReader({ meta, days, initialDay }: Props) {
           borderLeft: "1px solid var(--border)", minWidth: 0,
         }}>
 
-          {/* ── STICKY DAY NAVIGATION ── */}
-          <div style={{
+          {/* ── STICKY DAY CONTROLS: Previous · count · Mark done · Share · Next ── */}
+          <div className="dr-bar" style={{
             position: "sticky",
             top: 60,
             zIndex: 50,
             background: "var(--bg)",
             borderBottom: "1px solid var(--border)",
-            marginBottom: "1.5rem",
+            marginBottom: "1.25rem",
             marginLeft: "-2rem",
             marginRight: "-2rem",
-            paddingLeft: "2rem",
-            paddingRight: "2rem",
-            paddingTop: "10px",
-            paddingBottom: "10px",
-            display: "flex",
-            justifyContent: "space-between",
-            alignItems: "center",
+            padding: "8px 2rem 8px",
           }}>
-            <NavBtn
-              label="← Previous"
-              disabled={cur === 0}
-              onClick={() => handleSelect(cur - 1)}
-            />
-
-            {/* Day indicator with dots */}
-            <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
-              <span style={{
-                fontSize: 11, color: "var(--tl)", fontWeight: 700,
-                letterSpacing: ".1em", textTransform: "uppercase",
-              }}>
-                Day {cur + 1} of {days.length}
+            <div className="dr-bar-row">
+              <NavBtn
+                label="← Prev"
+                disabled={cur === 0}
+                onClick={() => handleSelect(cur - 1)}
+              />
+              <span className="dr-count" aria-label={`Day ${cur + 1} of ${days.length}`}>
+                {cur + 1}/{days.length}
               </span>
-              {/* Dot indicators */}
-              <div style={{ display: "flex", gap: 5 }}>
-                {days.map((_, i) => (
-                  <button
-                    key={i}
-                    onClick={() => handleSelect(i)}
-                    style={{
-                      width: i === cur ? 20 : 7,
-                      height: 7,
-                      borderRadius: 4,
-                      border: "none",
-                      background: i === cur ? day.accent : "var(--border)",
-                      cursor: "pointer",
-                      padding: 0,
-                      transition: "all .25s ease",
-                    }}
-                  />
-                ))}
-              </div>
-            </div>
-
-            <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={handleShareDay}
-                aria-label="Share this day"
-                className="gap-1.5 text-xs font-bold tracking-wide uppercase min-w-[44px] min-h-[44px]"
+              <button
+                type="button"
+                className="dr-done"
+                onClick={() => handleToggle(day.num)}
+                aria-pressed={dayDone}
+                style={{
+                  border: `1.5px solid ${dayDone ? day.accent : "#C08A3E"}`,
+                  background: dayDone ? day.accent : "transparent",
+                  color: dayDone ? "#fff" : "#8A5F1F",
+                }}
               >
-                <Share2 className="h-3.5 w-3.5" />
-              </Button>
+                {dayDone ? "✓ Done" : "✓ Mark done"}
+              </button>
+              <ShareButton title={`Day ${day.num}: ${day.title}`} text={day.revelation[0]} className="min-h-[44px]" />
               <NavBtn
                 label="Next →"
                 disabled={cur === days.length - 1}
                 onClick={() => handleSelect(cur + 1)}
               />
             </div>
-          </div>
-
-          {/* Day progress indicator */}
-          <div style={{ marginBottom: "1rem" }}>
-            <div style={{
-              fontSize: 11, fontWeight: 700, letterSpacing: ".08em",
-              textTransform: "uppercase", color: "var(--tl)", marginBottom: 6,
-            }}>
-              Day {cur + 1} of {days.length}
-            </div>
-            <div style={{
-              width: "100%", height: 3, borderRadius: 999,
-              background: "var(--bg3)", overflow: "hidden",
-            }}>
-              <div style={{
-                height: "100%", width: `${pct}%`,
-                background: "#E8C97A", borderRadius: 999,
-                transition: "width .4s ease",
-              }} />
+            <div className="dr-seg" role="group" aria-label="Jump to a day">
+              {days.map((d, i) => (
+                <button
+                  key={d.num}
+                  type="button"
+                  onClick={() => handleSelect(i)}
+                  aria-label={`Day ${d.num}${isDone(d.num) ? ", done" : ""}${i === cur ? ", current" : ""}`}
+                  aria-current={i === cur ? "step" : undefined}
+                  style={{ background: i === cur ? day.accent : isDone(d.num) ? "#C08A3E" : "var(--tl)", opacity: i === cur || isDone(d.num) ? 1 : 0.3 }}
+                />
+              ))}
             </div>
           </div>
 
           {/* Day header */}
           <div style={{
             display: "flex", alignItems: "flex-start", gap: 16,
-            marginBottom: "2rem", paddingBottom: "1.5rem",
+            marginBottom: "1.5rem", paddingBottom: "1.25rem",
             borderBottom: "1px solid var(--border)", flexWrap: "wrap",
           }}>
-            <div style={{
+            <div className="dr-badge" style={{
               width: 60, height: 60, borderRadius: 14, flexShrink: 0,
               background: day.bg, border: `1.5px solid ${day.accent}`,
               display: "flex", flexDirection: "column",
@@ -329,6 +278,7 @@ export function DayReader({ meta, days, initialDay }: Props) {
             </div>
 
             <div style={{ flex: 1, minWidth: 0 }}>
+              <div className="dr-kicker" style={{ color: day.accent }}>{day.name} · Day {day.num}</div>
               <h2 style={{
                 fontFamily: "'Cormorant Garamond',Georgia,serif",
                 fontSize: "clamp(1.5rem,3vw,2.2rem)",
@@ -353,24 +303,6 @@ export function DayReader({ meta, days, initialDay }: Props) {
               </div>
             </div>
 
-            <div style={{ display: "flex", gap: 8, alignItems: "center", flexShrink: 0 }}>
-              <ShareButton title={`Day ${day.num}: ${day.title}`} text={day.revelation[0]} />
-              <button
-                onClick={() => handleToggle(day.num)}
-                style={{
-                  display: "flex", alignItems: "center", gap: 6,
-                  padding: "7px 14px", borderRadius: 8,
-                  border: `1.5px solid ${dayDone ? day.accent : "var(--border)"}`,
-                  background: dayDone ? day.accent : "transparent",
-                  color: dayDone ? "#fff" : "var(--tm)",
-                  fontSize: 12, fontWeight: 700, letterSpacing: ".06em",
-                  textTransform: "uppercase", cursor: "pointer",
-                  fontFamily: "Lato,sans-serif", transition: "all .2s",
-                }}
-              >
-                {dayDone ? "✓ Done" : "Mark Done"}
-              </button>
-            </div>
           </div>
 
           <SaveProgressNudge />
@@ -525,7 +457,7 @@ function NavBtn({ label, disabled, onClick }: {
       size="sm"
       disabled={disabled}
       onClick={onClick}
-      className="font-bold tracking-wide text-xs uppercase min-h-[48px] min-w-[48px]"
+      className="dr-nav font-bold tracking-wide text-xs uppercase min-h-[44px] min-w-[44px]"
     >
       {label}
     </Button>
