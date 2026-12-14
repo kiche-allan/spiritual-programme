@@ -776,6 +776,28 @@ export const WEEKS_META: WeekMeta[] = [
   description: "Seven days on knowing God, not just knowing about Him: the difference between information and relationship, surrender, the daily Word, worship, prayer, solitude and fasting, and the fellowship of believers.",
 },
 
+{
+  id: 37,
+  slug: "life-in-the-spirit-helper-guidance-fruit-gifts-prayer-tender-heart-filling",
+  title: "Life in the Spirit",
+  subtitle: "Week Thirty-Seven",
+  heroVerse: "And I will ask the Father, and he will give you another advocate to help you and be with you forever — the Spirit of truth.",
+  heroRef: "John 14:16–17",
+  publishedAt: "2026-12-14",
+  totalDays: 7,
+  accentColor: "#1A3A6E",
+  themes: [
+    { label: "The Helper Who Stays",    days: "Mon", color: "#1A3A6E" },
+    { label: "Led by the Spirit",       days: "Tue", color: "#2E6B50" },
+    { label: "The Fruit of the Spirit", days: "Wed", color: "#BF8B3A" },
+    { label: "Power and Gifts",         days: "Thu", color: "#5A2D82" },
+    { label: "The Spirit Who Prays",    days: "Fri", color: "#7A1A1A" },
+    { label: "A Tender Heart",          days: "Sat", color: "#2C3E5A" },
+    { label: "Be Filled",               days: "Sun", color: "#8A2040" },
+  ],
+  description: "Seven days on life in the Holy Spirit: the Helper who stays, being led, the fruit He grows, the gifts He gives, how He prays in us, keeping a tender heart, and being filled each day.",
+},
+
 ];
 
 // ─── PROGRESS HELPERS (localStorage — swap for Supabase later) ───────────────
